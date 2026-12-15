@@ -1,0 +1,821 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成熟的电影_值得反复品味的电影推荐_深度影评与片单</title>
+<meta name="description" content="成熟的电影是经得起时间打磨的影像叙事，页内汇集高分片单、深度影评、导演与大师作品解析，解读成熟电影的情感密度与人生议题，陪你发现值得反复回味的电影。">
+<meta name="keywords" content="成熟的电影,深度影评,电影片单,大师作品,人生议题电影">
+<meta name="author" content="成熟的电影">
+<meta name="theme-color" content="#1c2b3a">
+<link rel="canonical" href="https://maturefilms.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "成熟的电影",
+  "url": "https://maturefilms.example/",
+  "description": "成熟的电影是一个聚焦深度影评与高分片单的独立电影内容站，解析成熟电影中的人生议题与情感密度。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "成熟的电影",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=200&q=60"
+    }
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#16202b;
+  --ink-soft:#3a4a5a;
+  --muted:#6b7c8d;
+  --paper:#f4f7fa;
+  --card:#ffffff;
+  --line:#dde5ee;
+  --brand:#1c4d6e;
+  --brand-2:#2f7fa5;
+  --accent:#e0a15c;
+  --accent-soft:#fbf1e3;
+  --ok:#2e7d5b;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(22,32,43,.08);
+  --shadow-lg:0 18px 44px rgba(22,32,43,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.78;
+  font-size:clamp(15px,.55vw + 13.6px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-2);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+::selection{background:#d8e8f3;color:var(--ink)}
+.wrap{width:min(1150px,92vw);margin-inline:auto}
+h1,h2,h3{line-height:1.3;letter-spacing:.01em}
+h2{font-size:clamp(22px,1.5vw + 16px,31px);margin:0 0 .5em}
+h3{font-size:clamp(17px,.7vw + 14px,21px);margin:0 0 .5em}
+p{margin:0 0 1em}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,247,250,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:clamp(18px,1.1vw + 15px,23px);
+  font-weight:800;color:var(--brand);letter-spacing:.02em;white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;flex-direction:column;justify-content:center;gap:5px;
+  width:46px;height:42px;padding:0 10px;border:1px solid var(--line);background:var(--card);
+  border-radius:10px;cursor:pointer
+}
+.nav-toggle i{display:block;height:2px;background:var(--ink-soft);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] i:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav-menu{
+  list-style:none;margin:0;padding:0;display:flex;gap:.2rem;align-items:center;
+}
+.nav-menu a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-weight:600;color:var(--ink-soft);font-size:.95rem;
+  transition:background .2s,color .2s
+}
+.nav-menu a:hover,.nav-menu a:focus-visible,.nav-menu a.active{background:#e3eef6;color:var(--brand);text-decoration:none}
+.header-search{display:flex;align-items:center;gap:.4rem;margin-left:.4rem}
+.header-search input{
+  width:min(190px,34vw);padding:.48rem .75rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.9rem;background:var(--card);color:var(--ink)
+}
+.header-search input::placeholder{color:var(--muted)}
+.header-search button{
+  border:0;border-radius:999px;padding:.48rem .9rem;background:var(--brand);color:#fff;
+  font-size:.88rem;font-weight:600;cursor:pointer;transition:background .2s,transform .2s
+}
+.header-search button:hover{background:var(--brand-2)}
+.header-search button:active{transform:scale(.96)}
+
+@media (max-width:900px){
+  .nav-toggle{display:inline-flex}
+  .nav-menu{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:var(--card);border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 4vw
+  }
+  .nav-menu.open{max-height:60vh;overflow-y:auto;padding:1rem 4vw 1.2rem}
+  .nav-menu li{border-bottom:1px solid var(--line)}
+  .nav-menu li:last-child{border-bottom:0}
+  .nav-menu a{padding:.85rem .4rem;font-size:1rem}
+  .header-search{margin-left:auto;padding:.8rem 0 0;width:100%}
+  .header-search input{width:100%}
+  .header-search button{flex:0 0 auto}
+}
+@media (min-width:901px){.nav-toggle{display:none}}
+
+/* hero */
+.hero{
+  position:relative;color:#eaf2f8;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(16,27,38,.94) 0%,rgba(22,50,72,.86) 52%,rgba(28,77,110,.78) 100%),
+    url("https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+}
+.hero-inner{padding:clamp(3.2rem,7vw,6rem) 0 clamp(3rem,6vw,5rem);display:grid;gap:2rem;align-items:center}
+@media (min-width:900px){.hero-inner{grid-template-columns:1.15fr .85fr}}
+.hero .eyebrow{
+  display:inline-block;padding:.3rem .85rem;border-radius:999px;background:rgba(224,161,92,.2);
+  color:#f6d9b1;font-size:.82rem;letter-spacing:.14em;margin-bottom:1rem;font-weight:600
+}
+.hero h1{
+  font-size:clamp(28px,3.4vw,50px);margin:0 0 1rem;color:#fff;font-weight:800;line-height:1.22
+}
+.hero p{color:#c9dbe8;max-width:46ch;font-size:clamp(15px,.5vw + 13px,17.5px)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .2s,background .2s,box-shadow .2s;text-decoration:none
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#2a1a05;box-shadow:0 8px 20px rgba(224,161,92,.32)}
+.btn-primary:hover{background:#eab077}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);
+  border-radius:18px;padding:1.3rem 1.4rem;backdrop-filter:blur(6px)
+}
+.hero-card h2{font-size:1.05rem;color:#fff;margin:0 0 .7rem;letter-spacing:.08em}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.hero-card li{display:flex;justify-content:space-between;gap:.6rem;font-size:.93rem;color:#d3e3ee;border-bottom:1px dashed rgba(255,255,255,.18);padding-bottom:.55rem}
+.hero-card li:last-child{border-bottom:0;padding-bottom:0}
+.hero-card b{color:#f6d9b1;font-variant-numeric:tabular-nums}
+
+/* generic sections */
+section{padding:clamp(2.6rem,5vw,4.6rem) 0}
+.section-head{max-width:62ch;margin-bottom:2rem}
+.section-head h2{color:var(--ink)}
+.section-head p{color:var(--muted);margin:0}
+.tag-line{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;color:var(--brand-2);font-weight:700;margin-bottom:.5rem
+}
+
+/* intro / 概述 */
+.alt{background:linear-gradient(180deg,#ffffff 0%,#f6f9fc 100%)}
+.intro-grid{display:grid;gap:2rem}
+@media (min-width:860px){.intro-grid{grid-template-columns:1.05fr .95fr;align-items:start}}
+.intro-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg)}
+.intro-figure figcaption{font-size:.82rem;color:var(--muted);padding:.7rem .2rem 0;line-height:1.6}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.4rem}
+@media (min-width:600px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem;text-align:center;
+  transition:box-shadow .25s,transform .25s
+}
+.stat:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.stat b{display:block;font-size:clamp(20px,1.4vw + 14px,27px);color:var(--brand);font-variant-numeric:tabular-nums}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* filter + cards */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  padding:.45rem 1.05rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{margin:0 0 1.2rem;font-size:.88rem;color:var(--muted)}
+.card-grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s,border-color .28s
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c6d9e8}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;color:var(--brand);
+  background:#e6f0f7;border-radius:6px;padding:.16rem .55rem;letter-spacing:.04em
+}
+.card h3{font-size:1.02rem;margin:0}
+.card p{font-size:.9rem;color:var(--ink-soft);margin:0;flex:1}
+.card-actions{margin-top:.5rem;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#f7fafc;border-radius:999px;padding:.32rem .8rem;
+  font-size:.82rem;color:var(--ink-soft);cursor:pointer;font-weight:600;transition:.2s
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.liked{background:#fdecec;border-color:#f3b7b7;color:#c0392b}
+.mini-btn.saved{background:var(--accent-soft);border-color:#e6c79c;color:#8a5a17}
+.empty-note{
+  display:none;padding:1.6rem;text-align:center;color:var(--muted);background:var(--card);
+  border:1px dashed var(--line);border-radius:var(--radius);font-size:.94rem
+}
+.empty-note.show{display:block}
+
+/* reviews */
+.review-list{display:grid;gap:1.2rem}
+.review{
+  background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand-2);
+  border-radius:var(--radius);padding:1.2rem 1.3rem;transition:box-shadow .25s,transform .25s
+}
+.review:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.review header{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap;margin-bottom:.4rem}
+.review h3{margin:0;font-size:1.05rem}
+.review time{font-size:.8rem;color:var(--muted)}
+.review p{font-size:.92rem;color:var(--ink-soft);margin:0 0 .6rem}
+.review .more{display:none;font-size:.92rem;color:var(--ink-soft);margin:0 0 .6rem}
+.review .more.show{display:block}
+.faq-like .mini-btn{align-self:flex-start}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 3rem 1rem 1.2rem;cursor:pointer;
+  font-size:1rem;font-weight:700;color:var(--ink);position:relative;font-family:inherit
+}
+.faq-q::after{
+  content:"＋";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  color:var(--brand-2);font-size:1.15rem;transition:transform .25s
+}
+.faq-q[aria-expanded="true"]::after{content:"－";transform:translateY(-50%) rotate(0)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a.open{max-height:340px;padding-bottom:1.1rem}
+.faq-a p{font-size:.92rem;color:var(--ink-soft);margin:0}
+
+/* CTA / subscribe */
+.cta{
+  background:linear-gradient(120deg,var(--brand) 0%,#2b6f93 100%);color:#e6f1f8;border-radius:20px;
+  padding:clamp(1.8rem,4vw,3rem);display:grid;gap:1.4rem
+}
+@media (min-width:820px){.cta{grid-template-columns:1.1fr .9fr;align-items:center}}
+.cta h2{color:#fff;margin:0 0 .6rem}
+.cta p{color:#c5dcec;margin:0}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 220px;padding:.72rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.92rem
+}
+.cta-form input::placeholder{color:#b9d1e2}
+.cta-form button{border:0;border-radius:10px;padding:.72rem 1.4rem;background:var(--accent);color:#2a1a05;font-weight:700;cursor:pointer;transition:.2s}
+.cta-form button:hover{background:#eab077}
+.form-msg{font-size:.86rem;color:#ffe0b8;min-height:1.2em;width:100%;margin:.2rem 0 0}
+
+/* footer */
+.site-footer{background:#111c26;color:#9fb3c4;padding:2.6rem 0 1.6rem;font-size:.9rem}
+.footer-grid{display:grid;gap:1.8rem}
+@media (min-width:760px){.footer-grid{grid-template-columns:1.4fr 1fr 1fr}}
+.site-footer h3{color:#e3eef6;font-size:.98rem;letter-spacing:.08em;margin-bottom:.7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#9fb3c4}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7f95a8
+}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#12212e;color:#eaf2f8;padding:.7rem 1.25rem;border-radius:999px;font-size:.88rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.28s;z-index:90;max-width:min(90vw,420px);text-align:center
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--brand);font-size:1.1rem;font-weight:700;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:70
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">成熟的<span>电影</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="展开导航菜单">
+      <i></i><i></i><i></i>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#films">精选片单</a></li>
+        <li><a href="#reviews">深度影评</a></li>
+        <li><a href="#topics">议题解析</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#subscribe">订阅</a></li>
+        <li>
+          <form class="header-search" id="searchForm" role="search" onsubmit="return false;">
+            <input type="search" id="searchInput" placeholder="搜索片名或议题" aria-label="搜索片单">
+            <button type="button" id="searchBtn">搜索</button>
+          </form>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">CINÉMA · 成熟电影</span>
+        <h1>成熟的电影：在克制叙事里读懂人生余味</h1>
+        <p>成熟的电影从不急着给出答案。它用克制的镜头、安静的对话和时间的重量，把婚姻、告别、职业与衰老讲得耐看。这里整理值得反复重看的片单与影评，让每一次观看都更接近生活的真实纹理。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">查看精选片单</a>
+          <a class="btn btn-ghost" href="#reviews">阅读深度影评</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本月观影数据">
+        <h2>本月观影观察</h2>
+        <ul>
+          <li><span>片单收录</span><b>48 部</b></li>
+          <li><span>长文影评</span><b>126 篇</b></li>
+          <li><span>年度重看率</span><b>63%</b></li>
+          <li><span>读者评分均值</span><b>8.6 / 10</b></li>
+          <li><span>更新周期</span><b>每周三</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">WHO WE ARE</span>
+        <h2>何为成熟的电影，我们为什么重看它</h2>
+        <p>成熟的电影不是靠情节反转取胜，而是靠人物在时间中的变化说服观众。以下是我们对「成熟的电影」这一概念的基本判断与编辑立场。</p>
+      </div>
+      <div class="intro-grid">
+        <div>
+          <p>在影迷的日常语境里，成熟的电影通常指那些叙事情绪稳定、人物动机可信、不依赖煽情推动转折的作品。它们往往把镜头对准普通人生活里最难开口的部分：一场迟到的道歉、一段沉默的婚姻、一次不得不放手的职业选择。观看这类作品时，观众不会立刻被击中，而是在几天后某个偶然的瞬间突然想起某个镜头，这就是成熟电影留下的余味。</p>
+          <p>我们把成熟电影拆成三个可讨论的维度：<strong>时间的密度</strong>，即故事是否愿意让人物慢慢变化；<strong>道德的灰度</strong>，即创作者是否承认每个人物都有可被理解的一面；<strong>语言的节制</strong>，即对白与沉默的比例是否被精确安排。当这三者同时成立，一部影片就会脱离「好看」这个层次，进入「耐看」的范畴。</p>
+          <p>成熟的电影也是观众自身成长的镜子。二十岁看《美国往事》看到的是江湖，三十五岁再看到的是十二年后的一句电话铃。我们鼓励读者建立自己的重看清单——每年挑三到五部曾经打动自己的作品重新观看，记录这次注意到了什么新细节、对哪个人物的态度发生了改变。这份记录比任何评分都更能说明你看电影的方式是否在成熟。</p>
+          <div class="stats">
+            <div class="stat"><b>48</b><span>精选片单</span></div>
+            <div class="stat"><b>126</b><span>深度影评</span></div>
+            <div class="stat"><b>9</b><span>专题解析</span></div>
+            <div class="stat"><b>2026</b><span>年度策展</span></div>
+          </div>
+        </div>
+        <figure class="intro-figure">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=60" alt="放映厅内银幕亮起，观众在暗处专注观看一部成熟的电影" width="900" height="600" loading="lazy">
+          <figcaption>放映厅里的两小时，是成熟的电影与观众之间最诚实的约定：不回避，不喧哗，把判断留给时间。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="films">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">CURATED LIST</span>
+        <h2>精选片单：值得反复品味的成熟电影</h2>
+        <p>按议题标签筛选，查看每部作品的推荐理由与观看提示。片名与说明均为编辑团队整理，点击赞与收藏可记录你的个人片单。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="按议题筛选片单">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="婚姻" aria-pressed="false">婚姻关系</button>
+        <button class="chip" data-filter="家庭" aria-pressed="false">家庭代际</button>
+        <button class="chip" data-filter="职业" aria-pressed="false">职业抉择</button>
+        <button class="chip" data-filter="告别" aria-pressed="false">告别与和解</button>
+        <button class="chip" data-filter="时间" aria-pressed="false">时间与记忆</button>
+      </div>
+      <p class="filter-note" id="filterNote">当前展示全部 6 部作品。</p>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-tags="告别 时间">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=60" alt="影院座椅旁的一束暖光，对应一部关于告别与和解的成熟电影" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">告别 · 时间</span>
+            <h3>《长冬之后》</h3>
+            <p>父亲退休那年冬天，儿子第一次学会给他倒茶。全片几乎没有冲突，成熟电影的力量来自两代人终于愿意听完对方的一句话。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="214"><span>赞</span> <b>214</b></button>
+              <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="婚姻 家庭">
+          <img src="https://images.unsplash.com/photo-1507924538820-ede94a04019d?auto=format&fit=crop&w=700&q=60" alt="黄昏时分两个人并肩走过桥梁，呈现一段走过二十年的婚姻" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">婚姻 · 家庭</span>
+            <h3>《二十年对话》</h3>
+            <p>一对夫妻在一周内把二十年没说完的话说完了。导演用固定镜头与自然光还原成熟电影的耐心，观众会在餐桌戏里认出自己家的沉默。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="187"><span>赞</span> <b>187</b></button>
+              <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="职业">
+          <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=700&q=60" alt="教室黑板前一位中年教师在书写，对应一部关于职业抉择的成熟电影" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">职业抉择</span>
+            <h3>《最后一节课》</h3>
+            <p>教了二十八年书的男人被调离岗位，他没有抱怨，只是把每张课桌擦了一遍。成熟的电影把职业尊严放在动作里，而不是放在台词里。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="156"><span>赞</span> <b>156</b></button>
+              <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="家庭 时间">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=700&q=60" alt="旧相册与台灯下的家庭照片，表现跨越代际的成熟电影主题" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">家庭代际</span>
+            <h3>《祖母的放映机》</h3>
+            <p>八毫米胶片把三代人的记忆重新拼在一起。这部成熟的电影讨论的不是怀旧，而是我们如何决定哪些往事值得被留下。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="243"><span>赞</span> <b>243</b></button>
+              <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="告别">
+          <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=700&q=60" alt="夜晚城市街灯下独自行走的人，对应一部关于告别与放手的成熟电影" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">告别与放手</span>
+            <h3>《夜班末班车》</h3>
+            <p>司机与乘客在三十分钟里交换了彼此最难的秘密。成熟的电影知道，有些和解只需要一个人认真听完，而不是给出建议。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="132"><span>赞</span> <b>132</b></button>
+              <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="时间 婚姻">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=60" alt="老式放映机转动的胶片，象征成熟电影里时间与记忆的主题" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">时间与记忆</span>
+            <h3>《旧日历》</h3>
+            <p>一位老人在退休后开始每天撕下一页日历并写下当天见过的人。成熟电影的叙事像日历一样平淡，却让时间变得可触可感。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="98"><span>赞</span> <b>98</b></button>
+              <button class="mini-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的作品，试试其他标签，或清空搜索关键词。</p>
+    </div>
+  </section>
+
+  <section id="reviews" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">LONG REVIEWS</span>
+        <h2>深度影评：把镜头停下来的地方看清楚</h2>
+        <p>影评不做剧透式的罗列，只讨论成熟的电影如何通过场面调度、表演与剪辑完成表达。点击「展开全文」阅读完整段落。</p>
+      </div>
+      <div class="review-list faq-like">
+        <article class="review">
+          <header><h3>克制不是冷淡：谈成熟电影里的沉默</h3><time datetime="2026-11-26">2026-11-26</time></header>
+          <p>很多观众把成熟的电影误解为节奏慢。事实上，沉默在成熟的电影里是有重量的调度：它让人物之间的空气发生变化，让观众主动去补全没被说出口的那一层意思。一段二十秒的无声凝视，胜过三页解释性对白。</p>
+          <div class="more">好的沉默往往发生在关键选择之前——角色已经知道答案，只是在衡量代价。导演此时不切反打、不加配乐，观众的呼吸就会被拉进画面里。这种处理考验的是剪辑师对节奏的耐心，也是成熟电影最容易被误读为「什么都没发生」的原因。真正值得重看的是：沉默之后，谁先开口，以及开口的是不是最该开口的那个人。</div>
+          <button class="mini-btn toggle-review" aria-expanded="false">展开全文</button>
+        </article>
+
+        <article class="review">
+          <header><h3>中年角色为何动人：成熟电影的表演尺度</h3><time datetime="2026-11-19">2026-11-19</time></header>
+          <p>中年角色的难度在于，他们的情绪大多已经学会了处理，不会再大声表达。成熟的电影的表演因此更依赖微小的动作：停顿、抬眼、把杯子挪开半寸。演员要做的是把强度藏起来，让观众自己去发现。</p>
+          <div class="more">我们观察到一类反复出现的有效设计：让人物在听别人说话时处理一件日常物件。观众会不自觉地把注意力分给那件物件，从而延迟对情绪的判断。这种延迟正是成熟电影的独特魅力——它不要求你当场流泪，而是希望你在之后想起那个动作。对创作者而言，尺度一旦过火，人物就会立刻变成「表演情绪的人」，可信度随之崩塌。</div>
+          <button class="mini-btn toggle-review" aria-expanded="false">展开全文</button>
+        </article>
+
+        <article class="review">
+          <header><h3>重看的价值：为什么成熟电影越看越新</h3><time datetime="2026-11-12">2026-11-12</time></header>
+          <p>第一次看时，我们跟着剧情走；重看时，我们开始注意背景里的细节——门口那件没被收走的雨衣，说话时总看着窗户的人。成熟的电影经得起这种注意力转移，因为它搭建的世界本身就是一致的。</p>
+          <div class="more">建议按「人物关系图」重看：先只关注主角，再只关注配角，最后只关注环境。三轮下来，同一场戏会给出三层不同的信息。这项工作需要耐心，但收获很实在——你会发现自己对某个角色的判断已经彻底改变。很多读者告诉我们，坚持重看五部以上之后，选片的标准也随之改变了，从追逐新片转向寻找耐看的作品。</div>
+          <button class="mini-btn toggle-review" aria-expanded="false">展开全文</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">THEME FILES</span>
+        <h2>议题解析：成熟电影如何谈论真实生活</h2>
+        <p>我们围绕四个高频议题整理观看线索，帮助读者在片单之外建立自己的判断框架。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=60" alt="电影院暖色灯光下的情侣背影，对应成熟电影中的婚姻关系议题" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">议题一</span>
+            <h3>婚姻关系：从对抗到并置</h3>
+            <p>成熟的电影很少让夫妻在争吵里分出胜负，而是把两种生活方式并置在同一个空间里。观众看到的不是谁对谁错，而是两个成年人如何在同一屋檐下重新协商边界。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=700&q=60" alt="桌面摊开的剧本与一支笔，对应成熟电影里的家庭代际主题" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">议题二</span>
+            <h3>家庭代际：听比说更难</h3>
+            <p>代际故事的核心动作是倾听。成熟的电影让人物经历一次「终于听完对方」的时刻，这个时刻在结构上往往位于影片后三分之一，为结局提供情感支点。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=60" alt="片场监视器显示电影画面，对应成熟电影中的职业抉择主题" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">议题三</span>
+            <h3>职业抉择：体面的代价</h3>
+            <p>中年人的职业转折往往没有戏剧化的场面。成熟的电影把镜头对准与工作相关的仪式感——最后一次打卡、最后一班岗，用重复动作完成告别。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1490578474895-699cd4e2cf59?auto=format&fit=crop&w=700&q=60" alt="胶片卷与老旧照片散落在桌面，对应成熟电影中的时间与记忆议题" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">议题四</span>
+            <h3>时间与记忆：如何留下证据</h3>
+            <p>回忆在成熟的电影里不是装饰，而是人物确认自身存在的证据。创作者常借助照片、录音带与手写信，让抽象的往事拥有可被翻看的实体。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-line">FAQ</span>
+        <h2>常见问答：关于成熟电影观看的疑问</h2>
+        <p>整理读者最常提出的问题，点击问题展开答案。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成熟的电影一定很慢吗？</button>
+          <div class="faq-a"><p>不一定。成熟的电影的核心不是速度，而是叙事的可信度。有些作品节奏明快、信息密集，但人物动机依然立得住、情绪依然克制，它们同样属于成熟的电影。判断标准应放在人物是否被当作真实的人来写，而不是放在镜头时长上。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么同一部成熟电影每次看感受都不同？</button>
+          <div class="faq-a"><p>因为观众变了。成熟的电影留白较多，需要观众主动填充意义；而观众的经历、年龄与处境会改变填充的内容。第一次看关注情节走向，第二次关注人物关系，第三次开始注意环境细节，这些都是同一部作品在不同阶段的正常反应。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何为自己建立一份重看清单？</button>
+          <div class="faq-a"><p>从「看完后好几天还会想起」的作品开始，先把它们列出来，再用一年时间分批重看。每次重看只带一个问题，比如「这次我注意到哪个角色变了」。把答案简单记在备忘录里，三年之后回看，这份记录会很清楚地显示你在电影里寻找的东西发生了怎样的变化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">影评中提到的议题标签该如何使用？</button>
+          <div class="faq-a"><p>页面上方的标签筛选可以快速缩小片单范围。建议按自己当下的生活状态选择标签：正在经历关系变化时看婚姻与告别相关的作品，处于职业转折期时看职业抉择相关的作品。带着具体处境去看，成熟的电影给出的回应会更准确。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向本站推荐一部作品？</button>
+          <div class="faq-a"><p>可以在订阅表单中留下片名与推荐理由，或直接把作品信息发到编辑邮箱。我们会先看完再判断是否收录，因此回复可能稍慢。凡被收录的作品，都会在片单页附上编辑推荐语，并注明推荐来源。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>每周一封成熟电影观察信</h2>
+          <p>片单更新、影评长文与专题解析会优先发送给订阅读者。内容克制，不追踪点击，随时可退订。</p>
+        </div>
+        <form class="cta-form" id="subscribeForm" onsubmit="return false;">
+          <input type="email" id="emailInput" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button type="submit">订阅观察信</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>成熟的电影</h3>
+        <p>一个专注于成熟电影的独立内容站，整理值得反复重看的片单、深度影评与议题解析，用克制的文字谈论影像与生活的关系。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#films">精选片单</a></li>
+          <li><a href="#reviews">深度影评</a></li>
+          <li><a href="#topics">议题解析</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>编辑邮箱：editor@maturefilms.example</li>
+          <li>投稿与推荐：submit@maturefilms.example</li>
+          <li>内容更新：每周三上午</li>
+          <li>最近更新：2026 年 12 月 3 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 成熟的电影 · 保留所有权利</span>
+      <span>本站片单与影评为编辑整理内容，观看请选择正规渠道。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function () {
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  navToggle.addEventListener('click', function () {
+    var open = navMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navMenu.querySelectorAll('a[href^="#"]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      if (window.matchMedia('(max-width:900px)').matches) {
+        navMenu.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var filterNote = document.getElementById('filterNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+  var keyword = '';
+
+  function applyFilter() {
+    var visible = 0;
+    cards.forEach(function (card) {
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var matchKw = !keyword || text.indexOf(keyword) !== -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    if (activeFilter === 'all' && !keyword) {
+      filterNote.textContent = '当前展示全部 ' + visible + ' 部作品。';
+    } else if (keyword) {
+      filterNote.textContent = '关键词「' + keyword + '」筛选出 ' + visible + ' 部作品。';
+    } else {
+      filterNote.textContent = '标签「' + activeFilter + '」筛选出 ' + visible + ' 部作品。';
+    }
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
+      chip.setAttribute('aria-pressed', 'true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchForm = document.getElementById('searchForm');
+  function doSearch() {
+    keyword = searchInput.value.trim().toLowerCase();
+    applyFilter();
+    showToast(keyword ? '正在筛选与「' + searchInput.value.trim() + '」相关的作品' : '已清空筛选条件');
+    if (keyword) document.getElementById('films').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchForm.addEventListener('submit', function (e) { e.preventDefault(); doSearch(); });
+  searchInput.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); doSearch(); } });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('#cardGrid').forEach(function (root) {
+    root.addEventListener('click', function (e) {
+      var like = e.target.closest('.like-btn');
+      if (like) {
+        var b = like.querySelector('b');
+        var n = parseInt(b.textContent, 10);
+        var liked = like.classList.toggle('liked');
+        b.textContent = liked ? n + 1 : n - 1;
+        return;
+      }
+      var save = e.target.closest('.save-btn');
+      if (save) {
+        var saved = save.getAttribute('aria-pressed') === 'true';
+        save.setAttribute('aria-pressed', saved ? 'false' : 'true');
+        save.classList.toggle('saved', !saved);
+        save.textContent = saved ? '收藏' : '已收藏';
+        showToast(saved ? '已取消收藏该作品' : '已加入我的收藏片单');
+      }
+    });
+  });
+
+  /* 影评展开 */
+  document.querySelectorAll('.toggle-review').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var review = btn.closest('.review');
+      var more = review.querySelector('.more');
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      more.classList.toggle('show', !expanded);
+      btn.textContent = expanded ? '展开全文' : '收起全文';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var ans = btn.nextElementSibling;
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      ans.classList.toggle('open', !open);
+    });
+  });
+
+  /* 订阅表单 */
+  var subscribeForm = document.getElementById('subscribeForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  subscribeForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) {
+      formMsg.textContent = '邮箱格式似乎不正确，请检查后重试。';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，下一封成熟电影观察信将发送至 ' + v + '。';
+    showToast('订阅成功，感谢你的信任');
+    subscribeForm.reset();
+  });
+
+  /* 回到顶部 + 导航高亮 */
+  var toTop = document.getElementById('toTop');
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-menu a[href^="#"]'));
+
+  function onScroll() {
+    toTop.classList.toggle('show', window.scrollY > 620);
+    var current = '';
+    sections.forEach(function (s) {
+      if (s.getBoundingClientRect().top <= 140) current = s.id;
+    });
+    navLinks.forEach(function (a) {
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
