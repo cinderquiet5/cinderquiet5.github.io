@@ -1,0 +1,974 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>山野春色_春季徒步赏花路线_山野春色摄影与露营</title>
+<meta name="description" content="山野春色带你走进春季山林：徒步赏花路线、野花图鉴、露营装备与摄影攻略，记录山谷、溪流、草地间的春日色彩，开启山野春色之旅。">
+<meta name="keywords" content="山野春色,春季徒步,赏花路线,山野摄影,春日露营">
+<link rel="canonical" href="https://www.shanyechunse.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="山野春色_春季徒步赏花路线_山野春色摄影与露营">
+<meta property="og:description" content="山野春色带你走进春季山林：徒步赏花路线、野花图鉴、露营装备与摄影攻略。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "山野春色",
+  "alternateName": "山野春色户外",
+  "url": "https://www.shanyechunse.example/",
+  "logo": "https://picsum.photos/seed/shanyechunse-logo/320/200",
+  "description": "山野春色是专注春季山野徒步、赏花、摄影与露营的内容与社群品牌。",
+  "foundingDate": "2018",
+  "slogan": "把一整个春天，走成脚下的路"
+}
+</script>
+<style>
+:root{
+  --brand:#2f7a4f;
+  --brand-deep:#1d5434;
+  --brand-light:#8fc9a3;
+  --accent:#e08a3c;
+  --accent-soft:#f6d7b8;
+  --ink:#1f2a24;
+  --ink-soft:#4a5a51;
+  --paper:#f4f7f2;
+  --card:#ffffff;
+  --line:#d8e3da;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,42,36,.09);
+  --shadow-lg:0 14px 40px rgba(31,42,36,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3{line-height:1.35;margin:0}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,242,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.7rem 0}
+.logo{
+  font-size:1.45rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--brand-light),var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:1rem;
+}
+.site-nav{margin-left:auto}
+.site-nav ul{display:flex;gap:1.5rem}
+.site-nav a{
+  font-size:.96rem;color:var(--ink-soft);padding:.35rem 0;position:relative;
+  transition:color .2s;
+}
+.site-nav a::after{
+  content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;
+  background:var(--accent);transition:right .25s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{color:var(--brand-deep)}
+.site-nav a:hover::after,.site-nav a:focus-visible::after{right:0}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.45rem .8rem;font-size:1rem;margin-left:auto;
+}
+.progress-bar{
+  position:absolute;left:0;bottom:-1px;height:2px;width:0;
+  background:linear-gradient(90deg,var(--brand),var(--accent));
+  transition:width .12s linear;
+}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  min-height:min(82vh,720px);display:grid;align-items:center;
+}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(110deg,rgba(20,45,30,.86) 8%,rgba(30,80,50,.62) 48%,rgba(224,138,60,.28) 100%);
+}
+.hero-inner{position:relative;z-index:2;padding:5rem 0 4rem;width:min(1180px,92vw);margin-inline:auto}
+.hero .eyebrow{
+  display:inline-block;font-size:.85rem;letter-spacing:.22em;
+  border:1px solid rgba(255,255,255,.5);padding:.28rem .9rem;border-radius:99px;
+  margin-bottom:1.4rem;
+}
+.hero h1{font-size:clamp(2.3rem,6vw,4rem);font-weight:800;letter-spacing:.02em}
+.hero h1 em{font-style:normal;color:var(--accent-soft)}
+.hero p.lead{
+  max-width:44rem;font-size:clamp(1rem,1.6vw,1.15rem);
+  color:#eaf3ec;margin:1.2rem 0 2rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem}
+.btn{
+  display:inline-block;padding:.8rem 1.6rem;border-radius:99px;font-weight:600;
+  border:0;transition:transform .2s,box-shadow .2s,background .2s;
+  font-size:.98rem;
+}
+.btn-primary{background:var(--accent);color:#2a1a08}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 10px 24px rgba(224,138,60,.45)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.55)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.26)}
+.hero-stats{
+  display:flex;flex-wrap:wrap;gap:2.2rem;margin-top:2.6rem;
+  border-top:1px solid rgba(255,255,255,.28);padding-top:1.4rem;
+}
+.hero-stats div strong{display:block;font-size:1.6rem;color:var(--accent-soft)}
+.hero-stats div span{font-size:.88rem;color:#d5e6d9}
+
+/* 通用区块 */
+section{padding:clamp(3rem,7vw,5.5rem) 0}
+.section-head{max-width:56rem;margin-bottom:2.2rem}
+.section-head .kicker{
+  color:var(--accent);font-weight:700;font-size:.86rem;letter-spacing:.18em;
+}
+.section-head h2{font-size:clamp(1.6rem,3.4vw,2.35rem);margin:.5rem 0 .8rem}
+.section-head p{color:var(--ink-soft);margin:0}
+.alt{background:#fff}
+
+/* 路线筛选 */
+.tools{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;margin-bottom:1.8rem}
+.tag-filters{display:flex;flex-wrap:wrap;gap:.55rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:99px;font-size:.9rem;
+  transition:all .2s;
+}
+.tag:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{position:relative;margin-left:auto;flex:0 1 260px}
+.search-box input{
+  width:100%;padding:.6rem 2.4rem .6rem 1rem;border-radius:99px;
+  border:1px solid var(--line);background:#fff;font-size:.92rem;color:var(--ink);
+  outline:none;transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,122,79,.15)}
+.search-box span{position:absolute;right:.9rem;top:50%;transform:translateY(-50%);color:var(--ink-soft);font-size:.9rem}
+
+.route-grid{
+  display:grid;gap:1.6rem;
+  grid-template-columns:repeat(auto-fill,minmax(290px,1fr));
+}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e6eee8}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.07)}
+.card .badge{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(255,255,255,.92);
+  color:var(--brand-deep);font-size:.76rem;font-weight:700;padding:.18rem .6rem;border-radius:99px;
+}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.12rem;margin-bottom:.5rem}
+.card-body p{font-size:.92rem;color:var(--ink-soft);margin:0 0 .9rem}
+.meta-row{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.8rem;color:var(--ink-soft);margin-bottom:.9rem}
+.meta-row span{background:var(--paper);border-radius:6px;padding:.12rem .5rem}
+.card-actions{display:flex;align-items:center;gap:.6rem;margin-top:auto}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:99px;
+  padding:.34rem .86rem;font-size:.85rem;color:var(--ink-soft);display:inline-flex;
+  align-items:center;gap:.35rem;transition:all .2s;
+}
+.act:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.act.liked{background:#fdeee1;border-color:var(--accent);color:#b0621f}
+.act.saved{background:#e7f3ec;border-color:var(--brand);color:var(--brand-deep)}
+.empty-note{color:var(--ink-soft);padding:2rem 0;font-size:.95rem}
+
+/* 图鉴 */
+.species-grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.species{
+  border-radius:var(--radius);overflow:hidden;background:#fff;border:1px solid var(--line);
+  box-shadow:var(--shadow);transition:transform .25s;
+}
+.species:hover{transform:translateY(-5px)}
+.species img{aspect-ratio:4/3;width:100%;object-fit:cover}
+.species .txt{padding:.9rem 1rem 1.1rem}
+.species h3{font-size:1rem}
+.species .latin{font-size:.78rem;color:var(--accent);letter-spacing:.04em;font-style:italic;display:block;margin:.2rem 0 .5rem}
+.species p{font-size:.86rem;color:var(--ink-soft);margin:0}
+
+/* 专栏图文交错 */
+.feature-list{display:grid;gap:2rem}
+.feature{
+  display:grid;grid-template-columns:1.05fr 1fr;gap:1.8rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+}
+.feature:nth-child(even){grid-template-columns:1fr 1.05fr}
+.feature:nth-child(even) .feature-img{order:2}
+.feature-img{height:100%;min-height:240px}
+.feature-img img{width:100%;height:100%;object-fit:cover}
+.feature-txt{padding:1.6rem 1.8rem 1.8rem}
+.feature-txt h3{font-size:1.25rem;margin-bottom:.7rem}
+.feature-txt p{font-size:.94rem;color:var(--ink-soft);margin:0 0 .9rem}
+.feature-txt .more{
+  display:inline-flex;align-items:center;gap:.35rem;color:var(--brand-deep);
+  font-weight:600;font-size:.9rem;border-bottom:1px dashed var(--brand-light);
+}
+
+/* 装备 */
+.gear-grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.gear{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem;box-shadow:var(--shadow);
+  border-top:4px solid var(--brand);
+  transition:transform .25s,box-shadow .25s;
+}
+.gear:nth-child(2n){border-top-color:var(--accent)}
+.gear:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.gear h3{font-size:1.05rem;margin-bottom:.6rem}
+.gear ul li{font-size:.9rem;color:var(--ink-soft);padding-left:1.1rem;position:relative;margin-bottom:.35rem}
+.gear ul li::before{content:"▸";position:absolute;left:0;color:var(--brand)}
+
+/* 评论/分享 */
+.talk{background:var(--brand-deep);color:#eaf3ec}
+.talk .section-head h2{color:#fff}
+.talk .section-head p{color:#bcd6c4}
+.comment-list{display:grid;gap:1rem;margin-bottom:1.6rem}
+.comment{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+  border-radius:var(--radius);padding:1rem 1.2rem;
+}
+.comment .who{font-size:.84rem;color:var(--accent-soft);margin-bottom:.3rem}
+.comment p{margin:0;font-size:.93rem;color:#dcebe1}
+.talk-toolbar{display:flex;flex-wrap:wrap;gap:.8rem}
+.talk-toolbar .btn-ghost:hover{background:rgba(255,255,255,.24)}
+.comment-more{margin-top:1rem}
+
+/* FAQ */
+.faq-list{max-width:56rem;display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--ink);display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .plus{color:var(--accent);font-size:1.2rem;transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;font-size:.93rem;color:var(--ink-soft)}
+.faq-item.open .faq-a{display:block}
+
+/* 订阅 */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand) 0%,var(--brand-deep) 70%,#143c26 100%);
+  color:#fff;border-radius:22px;padding:clamp(2rem,5vw,3.4rem);
+  display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:center;
+}
+.cta-band h2{font-size:clamp(1.5rem,3vw,2.1rem);margin-bottom:.8rem}
+.cta-band p{color:#cfe4d6;margin:0}
+.subscribe{display:flex;flex-wrap:wrap;gap:.7rem}
+.subscribe input{
+  flex:1 1 180px;padding:.75rem 1rem;border-radius:99px;border:0;
+  font-size:.94rem;outline:none;
+}
+.subscribe input:focus{box-shadow:0 0 0 3px rgba(224,138,60,.55)}
+.subscribe .btn-primary{white-space:nowrap}
+.form-msg{font-size:.86rem;color:var(--accent-soft);margin-top:.7rem;min-height:1.2rem}
+
+/* 页脚 */
+.site-footer{background:#16261d;color:#c3d5c8;padding:3rem 0 1.6rem;font-size:.9rem}
+.footer-grid{display:grid;gap:2rem;grid-template-columns:1.4fr 1fr 1fr 1fr}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .9rem}
+.site-footer a{color:#c3d5c8;transition:color .2s}
+.site-footer a:hover,.site-footer a:focus-visible{color:var(--accent-soft)}
+.site-footer li{margin-bottom:.45rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;font-size:.82rem;color:#8fa596;
+}
+
+/* 浮动按钮与 toast */
+.float-btns{position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;display:flex;flex-direction:column;gap:.6rem}
+.float-btns button{
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;background:var(--brand);
+  color:#fff;font-size:1rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;
+}
+.float-btns button.show{opacity:1;pointer-events:auto}
+.float-btns button:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(20,38,29,.94);color:#fff;padding:.7rem 1.3rem;border-radius:99px;
+  font-size:.9rem;z-index:99;opacity:0;pointer-events:none;transition:all .3s;
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .feature,.feature:nth-child(even){grid-template-columns:1fr}
+  .feature:nth-child(even) .feature-img{order:0}
+  .feature-img{min-height:210px}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-inner{flex-wrap:wrap}
+  .nav-toggle{display:inline-block}
+  .site-nav{
+    width:100%;margin-left:0;max-height:0;overflow:hidden;
+    transition:max-height .32s ease;
+  }
+  .site-nav.open{max-height:26rem}
+  .site-nav ul{flex-direction:column;gap:0;padding:.4rem 0 .8rem}
+  .site-nav li{border-bottom:1px solid var(--line)}
+  .site-nav a{display:block;padding:.75rem .2rem;font-size:1rem}
+  .site-nav a::after{display:none}
+  .hero-inner{padding:3.4rem 0 2.8rem}
+  .hero-stats{gap:1.4rem}
+  .hero-stats div strong{font-size:1.3rem}
+  .search-box{margin-left:0;flex:1 1 100%}
+  .feature-txt{padding:1.2rem 1.2rem 1.4rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#routes" style="position:absolute;left:-9999px">跳到路线推荐</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="山野春色 首页">
+      <span class="mark" aria-hidden="true">山</span>山野春色
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#routes">春季路线</a></li>
+        <li><a href="#flowers">野花图鉴</a></li>
+        <li><a href="#stories">山野纪事</a></li>
+        <li><a href="#gear">行装清单</a></li>
+        <li><a href="#talk">春色群聊</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <img class="hero-bg" src="https://picsum.photos/seed/shanyechunse-hero/1600/900" alt="清晨薄雾中的山野春色，山脊两侧铺满淡紫色野花与嫩绿草坡" loading="eager" fetchpriority="high">
+    <div class="hero-inner">
+      <span class="eyebrow">春季山野 · 徒步 · 赏花 · 摄影</span>
+      <h1 id="heroTitle">把一整个<em>山野春色</em>，走成脚下的路</h1>
+      <p class="lead">当山脊上的雪线退到身后，山谷里的溪水开始发亮。山野春色为每一个愿意早起两小时的人，整理出这个春天最值得走的路线、最该认得的野花，以及最不容易踩坑的装备与拍摄时机。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#routes">查看本季路线</a>
+        <a class="btn btn-ghost" href="#flowers">认识十二种野花</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>46</strong><span>条实测春花路线</span></div>
+        <div><strong>128</strong><span>种山野植物记录</span></div>
+        <div><strong>12年</strong><span>春季持续观测</span></div>
+        <div><strong>0.8万</strong><span>位同行山友</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="routes" aria-labelledby="routesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">SPRING ROUTES</span>
+        <h2 id="routesTitle">这个春天，去哪一处山野春色</h2>
+        <p>每条路线都经过春季实地回访，标注了花期窗口、爬升强度与最佳光线时段。把山野春色当作一场需要预约的展览，错过花期就要再等一年。</p>
+      </div>
+
+      <div class="tools">
+        <div class="tag-filters" id="tagFilters" role="group" aria-label="按类型筛选路线">
+          <button class="tag active" data-filter="all">全部路线</button>
+          <button class="tag" data-filter="赏花">赏花</button>
+          <button class="tag" data-filter="溪谷">溪谷</button>
+          <button class="tag" data-filter="轻徒步">轻徒步</button>
+          <button class="tag" data-filter="露营">露营</button>
+          <button class="tag" data-filter="摄影">摄影</button>
+        </div>
+        <div class="search-box">
+          <label for="routeSearch" style="position:absolute;left:-9999px">搜索路线</label>
+          <input id="routeSearch" type="search" placeholder="搜索山谷、花名或难度…" autocomplete="off">
+          <span aria-hidden="true">⌕</span>
+        </div>
+      </div>
+
+      <div class="route-grid" id="routeGrid">
+
+        <article class="card" data-tags="赏花 溪谷" data-key="青石溪 杜鹃 缓坡 亲子">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/scs-route1/800/500" alt="青石溪谷两岸盛开的野生杜鹃花与清澈溪流，山野春色满目" loading="lazy">
+            <span class="badge">花期 3月中—4月初</span>
+          </div>
+          <div class="card-body">
+            <h3>青石溪谷·杜鹃花道</h3>
+            <p>沿溪溯行六公里，崖壁上成片的野生杜鹃在三月下旬同时点亮。坡度平缓，适合第一次看山野春色的家庭组合。</p>
+            <div class="meta-row"><span>6.2 km</span><span>累计爬升 260 m</span><span>来回约 4 小时</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ <b>128</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="轻徒步 摄影" data-key="云顶草坡 日出 晨雾 摄影">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/scs-route2/800/500" alt="云顶草坡的春日晨雾与日出，草色 nuovi 新绿，山野春色层次分明" loading="lazy">
+            <span class="badge">最佳光线 05:40</span>
+          </div>
+          <div class="card-body">
+            <h3>云顶草坡·日出机位</h3>
+            <p>海拔一千一百米的缓坡草甸，四月新草还未被踩硬，晨雾贴着地面流动。带上长焦，可以拍到山野春色从暗到明的完整过渡。</p>
+            <div class="meta-row"><span>4.8 km</span><span>累计爬升 410 m</span><span>建议凌晨出发</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ <b>203</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="溪谷 露营" data-key="竹林 野餐 露营 溪流">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/scs-route3/800/500" alt="竹林深处的溪边营地，帐篷旁摆着野餐垫，背景是春意盎然的山野春色" loading="lazy">
+            <span class="badge">可过夜</span>
+          </div>
+          <div class="card-body">
+            <h3>竹影溪·林下营地</h3>
+            <p>林道尽头是一片被竹林挡风的小台地，夜间温度比谷口高两三度。适合把山野春色延长成一次两天一夜的慢行。</p>
+            <div class="meta-row"><span>5.5 km</span><span>无补给点</span><span>需自备水</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ <b>96</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="赏花 轻徒步" data-key="桃花 山脊 村落 赏花">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/scs-route4/800/500" alt="山坡上的野桃林与半山村落，淡粉色花海铺展，呈现柔和的山野春色" loading="lazy">
+            <span class="badge">花期 3月上—3月底</span>
+          </div>
+          <div class="card-body">
+            <h3>半山村·野桃林线</h3>
+            <p>从村口老井出发，穿过三层梯田进入野桃林。花期短促，最盛时只有十天左右，是每年山野春色最早亮相的地方。</p>
+            <div class="meta-row"><span>7.1 km</span><span>累计爬升 320 m</span><span>村内有补给</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ <b>157</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="摄影 溪谷" data-key="瀑布 长曝 水雾 摄影">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/scs-route5/800/500" alt="细长瀑布垂落在苔藓岩壁上，水雾中透出春日的清亮光线，山野春色湿润而安静" loading="lazy">
+            <span class="badge">长曝光推荐</span>
+          </div>
+          <div class="card-body">
+            <h3>白练瀑·慢门溪谷</h3>
+            <p>三级跌水藏在密林之后，四月水量适中，水雾会把四周的苔色衬得格外鲜亮。山野春色在这里呈现为一种安静的湿润感。</p>
+            <div class="meta-row"><span>3.6 km</span><span>湿滑路段约 400 m</span><span>需防滑鞋</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ <b>84</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="赏花 露营" data-key="高山草甸 星空 赏花 露营">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/scs-route6/800/500" alt="高山草甸上的营地与远处晚霞，草丛间点缀着黄色野花，山野春色开阔辽远" loading="lazy">
+            <span class="badge">高海拔 需备案</span>
+          </div>
+          <div class="card-body">
+            <h3>甸上风·高山花期环线</h3>
+            <p>环形草甸在五月进入花期峰值，黄色与白色野花连成一片。风大而昼暖夜寒，山野春色的另一种表情是辽阔。</p>
+            <div class="meta-row"><span>11.4 km</span><span>累计爬升 680 m</span><span>建议双日</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♡ <b>241</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有找到匹配的路线，试试换一个关键词，比如“杜鹃”“溪谷”或“轻徒步”。</p>
+    </div>
+  </section>
+
+  <section id="flowers" class="alt" aria-labelledby="flowersTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FIELD GUIDE</span>
+        <h2 id="flowersTitle">认识它们，山野春色才真正属于你</h2>
+        <p>山野春色不是一层颜色，而是数十种植物在两周里轮流登场的结果。下面六种是春季山径上最容易被认出的面孔，附带辨识要点与常见误认。</p>
+      </div>
+
+      <div class="species-grid">
+        <article class="species">
+          <img src="https://picsum.photos/seed/scs-fl-1/600/450" alt="山野春色中成簇开放的淡紫色野生杜鹃，叶片革质有光泽" loading="lazy">
+          <div class="txt">
+            <h3>野生杜鹃</h3>
+            <span class="latin">Rhododendron simsii</span>
+            <p>三月下旬最先开满崖壁，花瓣喉部有深色斑点。花蜜不可入口，远观与拍摄为宜。</p>
+          </div>
+        </article>
+        <article class="species">
+          <img src="https://picsum.photos/seed/scs-fl-2/600/450" alt="林缘成片的二月兰，蓝紫色花冠在林下形成柔和的山野春色" loading="lazy">
+          <div class="txt">
+            <h3>二月兰</h3>
+            <span class="latin">Orychophragmus violaceus</span>
+            <p>林缘与疏林地的常客，一片蓝紫色铺开时几乎不需要构图，山野春色自带底色。</p>
+          </div>
+        </article>
+        <article class="species">
+          <img src="https://picsum.photos/seed/scs-fl-3/600/450" alt="坡地上开放的黄色蒲公英花序，逆光下绒毛清晰，山野春色明快" loading="lazy">
+          <div class="txt">
+            <h3>蒲公英</h3>
+            <span class="latin">Taraxacum officinale</span>
+            <p>草地与路肩最早报春的黄色。晨间闭合，正午全开，是判断当日光照强度的直观信号。</p>
+          </div>
+        </article>
+        <article class="species">
+          <img src="https://picsum.photos/seed/scs-fl-4/600/450" alt="溪边的水芹菜嫩叶簇生，绿色鲜亮，山野春色中难得的可辨识野菜" loading="lazy">
+          <div class="txt">
+            <h3>水芹</h3>
+            <span class="latin">Oenanthe javanica</span>
+            <p>只能生长在清浅溪边，叶形羽状。采摘需与有毒芹类严格区分，不确定就不采。</p>
+          </div>
+        </article>
+        <article class="species">
+          <img src="https://picsum.photos/seed/scs-fl-5/600/450" alt="淡粉白色的野樱花朵缀满枝条，背景是虚化的山野春色林冠" loading="lazy">
+          <div class="txt">
+            <h3>野樱</h3>
+            <span class="latin">Prunus serrulata</span>
+            <p>比栽培樱更疏朗，枝条横向伸展，花期短、落得快，遇上一场春雨就只剩花瓣铺路。</p>
+          </div>
+        </article>
+        <article class="species">
+          <img src="https://picsum.photos/seed/scs-fl-6/600/450" alt="湿润岩壁上的紫花地丁，花朵低矮成片，构成山野春色的近景细节" loading="lazy">
+          <div class="txt">
+            <h3>紫花地丁</h3>
+            <span class="latin">Viola philippica</span>
+            <p>低矮贴地，常被踩在脚下。蹲下来看，它构成了山野春色里最容易被忽略的近景。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">NOTES FROM THE HILLS</span>
+        <h2 id="storiesTitle">山野纪事：关于光线、脚步与耐心</h2>
+        <p>我们记录的不是风景本身，而是山野春色如何改变一个人的时间感。以下三篇来自本月实地踏访，可作为行程安排的参考。</p>
+      </div>
+
+      <div class="feature-list">
+        <article class="feature">
+          <div class="feature-img">
+            <img src="https://picsum.photos/seed/scs-story1/900/600" alt="清晨五点山径上的头灯与雾气，山野春色在前方慢慢亮起" loading="lazy">
+          </div>
+          <div class="feature-txt">
+            <h3>为什么山野春色要在清晨看</h3>
+            <p>同一片山谷，正午与清晨是两种颜色。低角度的光斜切草坡，把花的阴影拉长，新叶的通透感被强调。湿度高时雾气贴着地面流动，层次从近到远自然拉开。这也是为什么我们把大多数赏花路线的最佳窗口定在日出后一小时内。</p>
+            <p>如果你接受不了凌晨出发，把目标换成傍晚前的最后一小时，同样能得到接近的柔和光线，只是露水更少、空气稍干。山野春色从来不只有一种打开方式。</p>
+            <span class="more">阅读完整观察记录 →</span>
+          </div>
+        </article>
+
+        <article class="feature">
+          <div class="feature-img">
+            <img src="https://picsum.photos/seed/scs-story2/900/600" alt="山友蹲在花丛旁近距离观察野花，背景是连绵的春日山野" loading="lazy">
+          </div>
+          <div class="feature-txt">
+            <h3>慢下来，才能看见山野春色的细节</h3>
+            <p>很多人把赏花路线当成打卡清单，两小时走完、拍十张照片就撤。但山野春色真正的密度在细节里：一朵花苞开裂的瞬间、蜂类在不同花序之间固定的飞行路线、溪水冲过石头时颜色深浅的变化。走慢一点，把配速降到每公里四十分钟，你看到的东西会完全不同。</p>
+            <p>我们建议每条路线预留至少一次的“停下十分钟”，关掉耳机，只听风、水和脚踩松针的声音。这种停顿，往往才是山野春色给人最持久的记忆。</p>
+            <span class="more">阅读完整观察记录 →</span>
+          </div>
+        </article>
+
+        <article class="feature">
+          <div class="feature-img">
+            <img src="https://picsum.photos/seed/scs-story3/900/600" alt="山谷里新绿与旧叶共存的地表，春天的山野春色从泥土中生长出来" loading="lazy">
+          </div>
+          <div class="feature-txt">
+            <h3>春天的山野，也是需要被照顾的山野</h3>
+            <p>花期集中在两周之内，意味着土壤与幼芽最脆弱的时间也集中在这两周。踩实的草甸要两年才能恢复，折下的花枝不会再开第二次。我们坚持三个原则：不踩花丛、不折枝、不走捷径。所有路线都已标出可行走的既有路径。</p>
+            <p>带走自己的垃圾，也带走看到的不属于山野的杂物。这样明年春天再来，山野春色依然完整——这才是我们持续记录它的理由。</p>
+            <span class="more">阅读完整观察记录 →</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="gear" class="alt" aria-labelledby="gearTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">PACKING LIST</span>
+        <h2 id="gearTitle">春季山野行装：轻装但别欠准备</h2>
+        <p>春季山野春色的最大变量是昼夜温差与湿滑路面。以下四组清单按用途拆分，可依照路线长度与是否过夜自行裁剪。</p>
+      </div>
+
+      <div class="gear-grid">
+        <div class="gear">
+          <h3>穿着系统</h3>
+          <ul>
+            <li>速干内层一件，排汗不贴身</li>
+            <li>薄抓绒中层应对清晨低温</li>
+            <li>防风外壳必备，春雨说来就来</li>
+            <li>防滑登山鞋，溪谷段尤为关键</li>
+          </ul>
+        </div>
+        <div class="gear">
+          <h3>摄影与记录</h3>
+          <ul>
+            <li>长焦镜头用于压缩花海层次</li>
+            <li>小型三脚架应对溪谷长曝</li>
+            <li>备用电池，清晨低温掉电快</li>
+            <li>偏振镜可压掉叶片反光</li>
+          </ul>
+        </div>
+        <div class="gear">
+          <h3>补给与安全</h3>
+          <ul>
+            <li>水按每小时 500 ml 准备</li>
+            <li>高热量小食，避免长时间空腹</li>
+            <li>头灯、口哨、保温毯三件套</li>
+            <li>提前离线地图，林区信号弱</li>
+          </ul>
+        </div>
+        <div class="gear">
+          <h3>环保与规范</h3>
+          <ul>
+            <li>垃圾袋，所有废弃物随身带走</li>
+            <li>不使用明火，不接近枯草区</li>
+            <li>遇到野生动物保持距离</li>
+            <li>不采摘、不移植、不投喂</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="talk" class="talk" aria-labelledby="talkTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">COMMUNITY</span>
+        <h2 id="talkTitle">春色群聊：来自同行山友的反馈</h2>
+        <p>这些留言来自本季完成路线的同行者。它们比攻略更接近现场，也常常决定下一条实地回访的重点。</p>
+      </div>
+
+      <div class="comment-list" id="commentList">
+        <div class="comment"><div class="who">林间小径 · 3 月 21 日走完青石溪谷线</div><p>清晨六点进谷，水汽很重，杜鹃颜色比照片更艳。回程时人开始变多，建议早点出发，山野春色最安静的就是那第一小时。</p></div>
+        <div class="comment"><div class="who">阿蕨 · 云顶草坡日出机位</div><p>凌晨四点半出发没问题，草坡顶上风比想象中大，多带一层保暖很必要。日出后半小时雾气开始散，那几分钟是这次山野春色最好的画面。</p></div>
+        <div class="comment"><div class="who">周一不加班 · 半山村野桃林</div><p>花期真的太短了，前一周还是花苞，再来看已经落一地。村口有热茶可以补给，山野春色配一杯热茶，值回早起的困。</p></div>
+      </div>
+
+      <div class="comment-list" id="moreComments" hidden>
+        <div class="comment"><div class="who">慢走的人 · 竹影溪林下营地</div><p>夜里温度不低，帐篷外能听见溪声。第二天早上在竹林里看到一大片紫花地丁，近看才明白山野春色的细节有多密。</p></div>
+        <div class="comment"><div class="who">石头他爸 · 白练瀑慢门溪谷</div><p>湿滑路段确实要小心，防滑鞋比胶底好太多。三脚架放在下游石头上最稳，长曝之后水雾几乎成了丝绸，山野春色的安静感一下就出来了。</p></div>
+      </div>
+
+      <div class="talk-toolbar">
+        <button class="btn btn-ghost comment-more" id="moreBtn" type="button">展开更多留言（2）</button>
+        <button class="btn btn-ghost" id="shareBtn" type="button">分享页面</button>
+        <button class="btn btn-ghost" id="copyBtn" type="button">复制链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于春季山野春色的常见疑问</h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">什么时间最容易看到完整的山野春色？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">以本季观测而言，三月中旬至五月上旬按海拔依次推进：低海拔野桃最早，三月中下旬进入杜鹃与水芹期，四月是二月兰与野樱的主场，五月高海拔草甸才进入花期峰值。每条路线上的标签都标注了对应的窗口。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">完全没有户外经验，可以从哪条开始？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">建议从青石溪谷杜鹃花道或白练瀑慢门溪谷起步，里程都在六公里以内，累计爬升不大，且沿途有明确路径。第一次出行尽量在上午完成往返，留出充足休息时间。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">山野春色路线需要提前预约吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">多数路线无需预约，但涉及高山草甸及露营的路线需按要求提前登记。春季周末人流集中，停车场在上午九点后往往已满，建议错峰或选择工作日前往。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">遇到下雨，春天还可以进山吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">小雨天气其实很适合观察山野春色，雾气会让层次更柔和，但务必避开溪谷涨水时段与湿滑岩壁。遇到雷雨或连续暴雨预警，请取消行程，安全永远优先于风景。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">拍摄野花时有哪些需要注意的地方？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">尽量不踩入花丛取景，可借助长焦从路径上拍摄；不使用闪光灯直打昆虫与花朵；不为了构图折断枝条或搬动石块。把山野春色留在原处，它才会在下一季继续出现。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">每周一封山野春色简报</h2>
+          <p>花期预报、路线回访、装备更新，以及同行山友的现场反馈。每周一早八点送到你的收件箱，随时可退订。</p>
+        </div>
+        <div>
+          <form class="subscribe" id="subForm" novalidate>
+            <label for="email" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input id="email" type="email" placeholder="输入你的邮箱地址" required>
+            <button class="btn btn-primary" type="submit">订阅简报</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>山野春色</h4>
+        <p>山野春色是一个专注春季山野徒步、赏花、摄影与露营的内容与社群品牌。我们持续记录每一年的花期与路径变化，帮助更多人用合适的方式走进山野。</p>
+      </div>
+      <div>
+        <h4>路线导航</h4>
+        <ul>
+          <li><a href="#routes">春季路线推荐</a></li>
+          <li><a href="#flowers">野花图鉴</a></li>
+          <li><a href="#stories">山野纪事</a></li>
+          <li><a href="#gear">行装清单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社群</h4>
+        <ul>
+          <li><a href="#talk">春色群聊</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>提示</h4>
+        <ul>
+          <li>出行前查看天气与花期</li>
+          <li>带走垃圾，不折花枝</li>
+          <li>结伴同行，告知行程</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 山野春色 · 保留所有权利</span>
+      <span>把一整个春天，走成脚下的路</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-btns">
+  <button id="toTopBtn" type="button" aria-label="回到顶部">↑</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 滚动进度与回到顶部 */
+  var progressBar = document.getElementById('progressBar');
+  var toTopBtn = document.getElementById('toTopBtn');
+  function onScroll(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var pct = max > 0 ? (h.scrollTop / max) * 100 : 0;
+    progressBar.style.width = pct + '%';
+    if(h.scrollTop > 500){ toTopBtn.classList.add('show'); }
+    else { toTopBtn.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTopBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 路线筛选 + 搜索 */
+  var filters = document.getElementById('tagFilters');
+  var searchInput = document.getElementById('routeSearch');
+  var grid = document.getElementById('routeGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var key = (card.getAttribute('data-key') || '') + ' ' + tags + ' ' + card.textContent;
+      var matchTag = currentFilter === 'all' || tags.indexOf(currentFilter) > -1;
+      var matchQuery = !q || key.toLowerCase().indexOf(q) > -1;
+      var show = matchTag && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.hidden = visible !== 0;
+  }
+
+  filters.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    filters.querySelectorAll('.tag').forEach(function(b){ b.classList.remove('active'); });
+    btn.classList.add('active');
+    currentFilter = btn.getAttribute('data-filter');
+    applyFilter();
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var num = likeBtn.querySelector('b');
+      var liked = likeBtn.classList.toggle('liked');
+      var count = parseInt(num.textContent, 10);
+      num.textContent = liked ? count + 1 : Math.max(0, count - 1);
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '路线已加入你的春日清单' : '已从春日清单移除');
+    }
+  });
+
+  /* 展开更多留言 */
+  var moreBtn = document.getElementById('moreBtn');
+  var moreComments = document.getElementById('moreComments');
+  moreBtn.addEventListener('click', function(){
+    var hidden = moreComments.hidden;
+    moreComments.hidden = !hidden;
+    moreBtn.textContent = hidden ? '收起留言' : '展开更多留言（2）';
+  });
+
+  /* 分享与复制链接 */
+  var shareBtn = document.getElementById('shareBtn');
+  var copyBtn = document.getElementById('copyBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'山野春色', text:'春季徒步赏花路线与摄影攻略', url:location.href})
+        .catch(function(){ showToast('已准备好分享，可手动复制页面链接'); });
+    } else {
+      showToast('可复制页面链接分享给你想同行的人');
+    }
+  });
+  copyBtn.addEventListener('click', function(){
+    var url = location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){
+      formMsg.textContent = '请填写一个有效的邮箱地址，例如 name@example.com';
+      return;
+    }
+    formMsg.textContent = '订阅成功，下一封山野春色简报将在周一早八点送达。';
+    subForm.reset();
+  });
+})();
+</script>
+</body>
+  </html>
